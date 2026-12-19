@@ -260,6 +260,7 @@ margin:8px 0;
 .whatsapp-btn{
 position:fixed;
 bottom:20px;
+ transition:bottom 0.3s ease;
 right:25px;
 background:#25D366;
 color:white;
@@ -273,6 +274,9 @@ font-size:28px;
 text-decoration:none;
 box-shadow:0 2px 10px rgba(0,0,0,.3);
 z-index:1000;
+}
+ .whatsapp-btn.move-up{
+bottom:80px;
 }
 
  .top-btn{
@@ -599,17 +603,21 @@ new Date().getFullYear();
 function toggleDarkMode(){
 document.body.classList.toggle("dark-mode");
 }
+ 
+
  window.addEventListener("scroll", function(){
     const topButton = document.querySelector(".top-btn");
+    const whatsappButton = document.querySelector(".whatsapp-btn");
 
     if(window.scrollY > 100){
         topButton.style.display = "flex";
+        whatsappButton.classList.add("move-up");
     }else{
         topButton.style.display = "none";
+        whatsappButton.classList.remove("move-up");
     }
 });
 </script>
-
 
 <a href="https://wa.me/966563578701"
    class="whatsapp-btn"
