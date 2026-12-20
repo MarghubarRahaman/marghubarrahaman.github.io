@@ -13,7 +13,32 @@
 
 <link rel="icon" href="logo.png">
 
+
+ <link rel="icon" href="logo.png">
+
 <style>
+
+.professional-skills-list{
+display:grid;
+grid-template-columns:repeat(2,minmax(0,1fr));
+column-gap:25px;
+row-gap:8px;
+padding-left:25px;
+margin:15px 0 25px;
+}
+
+@media(max-width:600px){
+.professional-skills-list{
+grid-template-columns:1fr;
+}
+}
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+}   
 
 *{
 margin:0;
@@ -523,10 +548,11 @@ To obtain a challenging position where I can utilize my skills, knowledge and ex
     
 
 <ul class="professional-skills-list">
+   
     <li>Microsoft Office</li>
     <li>Tally ERP</li>
     <li>Microsoft Excel</li>
-    <li>Computer Education &amp; Training</li>
+    <li>Computer Education & Training</li>
 </ul>
 
 
