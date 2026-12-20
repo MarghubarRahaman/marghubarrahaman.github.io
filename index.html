@@ -683,6 +683,34 @@ function toggleDarkMode(){
         whatsappButton.classList.remove("move-up");
     }
 });
+
+    const navLinks = document.querySelectorAll('nav a[href^="#"]');
+
+function updateActiveNavigation(){
+    const nav = document.querySelector("nav");
+    if(!nav) return;
+
+    const scrollPosition = window.scrollY + nav.offsetHeight + 30;
+    let activeSection = "";
+
+    navLinks.forEach(link => {
+        const section = document.querySelector(link.getAttribute("href"));
+
+        if(section && section.offsetTop <= scrollPosition){
+            activeSection = link.getAttribute("href");
+        }
+    });
+
+    navLinks.forEach(link => {
+        link.classList.toggle(
+            "active",
+            link.getAttribute("href") === activeSection
+        );
+    });
+}
+
+window.addEventListener("scroll", updateActiveNavigation, {passive:true});
+window.addEventListener("load", updateActiveNavigation);
 </script>
 
 <a href="https://wa.me/966563578701"
