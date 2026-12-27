@@ -467,10 +467,10 @@ z-index:999;
 /* Portfolio animation enhancements: subtle, accessible and dark-mode friendly */
 @media (prefers-reduced-motion: no-preference) {
   .animate-ready section.reveal-section {
-    
     transform: translateX(-65px);
     transition: transform 1.4s cubic-bezier(.2,.65,.2,1);
-  }
+    backface-visibility: hidden;
+}
   .animate-ready section.reveal-section.slide-right {
     transform: translateX(65px);
   }
