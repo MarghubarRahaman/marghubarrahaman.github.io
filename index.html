@@ -109,7 +109,11 @@ background:#f4f6f9;
 color:#222222;
 line-height:1.6;
 }
-
+/* Improve text readability in light mode */
+body:not(.dark-mode) section p,
+body:not(.dark-mode) section li {
+    color: #222222;
+}
 header{
 background:linear-gradient(135deg,#0d6efd,#084298);
 color:white;
