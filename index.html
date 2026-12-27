@@ -463,9 +463,9 @@ z-index:999;
 /* Portfolio animation enhancements: subtle, accessible and dark-mode friendly */
 @media (prefers-reduced-motion: no-preference) {
   .animate-ready section.reveal-section {
-    opacity: 0;
+    
     transform: translateX(-65px);
-    transition: opacity 1.4s ease, transform 1.4s cubic-bezier(.2,.65,.2,1);
+    transition: transform 1.4s cubic-bezier(.2,.65,.2,1);
   }
   .animate-ready section.reveal-section.slide-right {
     transform: translateX(65px);
@@ -474,8 +474,8 @@ z-index:999;
     transform: scale(.94);
   }
   .animate-ready section.reveal-section.is-visible {
-    opacity: 1;
-    transform: translateY(0);
+    
+    transform: none;
   }
   section, .website-project-card {
     transition: box-shadow .65s ease, border-color .65s ease, background-color .65s ease;
