@@ -17,7 +17,58 @@
  <link rel="icon" href="logo.png">
 
 <style>
+/* WEBSITE PROJECTS */
 
+.website-projects-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.website-project-card {
+    background: #ffffff;
+    padding: 22px;
+    border-radius: 12px;
+    border: 1px solid #e0e6ed;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.website-project-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+.website-project-card h3 {
+    color: #0d6efd;
+    margin-bottom: 12px;
+}
+
+.website-project-card p {
+    line-height: 1.7;
+    margin-bottom: 18px;
+}
+
+.website-project-card a {
+    display: inline-block;
+    background: #0d6efd;
+    color: white;
+    padding: 10px 18px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.website-project-card a:hover {
+    background: #084298;
+}
+
+@media (max-width: 768px) {
+    .website-projects-grid {
+        grid-template-columns: 1fr;
+    }
+}
 .professional-skills-list{
 display:grid;
 grid-template-columns:250px 250px;
@@ -574,7 +625,54 @@ To obtain a challenging position where I can utilize my skills, knowledge and ex
 
 </div>
 </section>
+<!-- WEBSITE PROJECTS SECTION -->
+<section id="website-projects">
 
+    <h2>💻 Website Projects</h2>
+
+    <div class="website-projects-grid">
+
+        <div class="website-project-card">
+            <h3>🌐 Personal Portfolio</h3>
+            <p>
+                My professional portfolio showcasing my work experience,
+                educational qualifications, professional skills,
+                achievements, and certifications.
+            </p>
+            <a href="https://marghubarrahaman.github.io/"
+               target="_blank" rel="noopener noreferrer">
+                View Website
+            </a>
+        </div>
+
+        <div class="website-project-card">
+            <h3>🏢 NR Enterprises</h3>
+            <p>
+                A professional business website developed for
+                NR Enterprises, Kadiri, Andhra Pradesh.
+            </p>
+            <a href="https://nrenterprisesco.github.io/"
+               target="_blank" rel="noopener noreferrer">
+                View Website
+            </a>
+        </div>
+
+        <div class="website-project-card">
+            <h3>🏥 HITAYU Laser Piles Clinic</h3>
+            <p>
+                A healthcare website presenting clinic information,
+                treatments, medical services, and interactive
+                website features.
+            </p>
+            <a href="https://hitayulaserpilesclinic.github.io/"
+               target="_blank" rel="noopener noreferrer">
+                View Website
+            </a>
+        </div>
+
+    </div>
+
+</section>
  
 <section>
 
