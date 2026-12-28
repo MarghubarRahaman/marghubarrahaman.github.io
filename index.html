@@ -466,21 +466,27 @@ z-index:999;
 
 /* Portfolio animation enhancements: subtle, accessible and dark-mode friendly */
 @media (prefers-reduced-motion: no-preference) {
-  .animate-ready section.reveal-section {
-    transform: translateX(-65px);
-    transition: transform 1.4s cubic-bezier(.2,.65,.2,1);
-    backface-visibility: hidden;
-}
-  .animate-ready section.reveal-section.slide-right {
-    transform: translateX(65px);
-  }
-  .animate-ready section.reveal-section.zoom-in {
-    transform: scale(.94);
-  }
-  .animate-ready section.reveal-section.is-visible {
-    
+ /* Clear text with subtle section animation */
+
+.animate-ready section.reveal-section {
     transform: none;
-  }
+    opacity: 1;
+    transition: box-shadow 1.4s ease;
+}
+
+.animate-ready section.reveal-section.slide-right {
+    transform: none;
+}
+
+.animate-ready section.reveal-section.zoom-in {
+    transform: none;
+}
+
+.animate-ready section.reveal-section.is-visible {
+    transform: none;
+    opacity: 1;
+    box-shadow: 0 8px 25px rgba(13, 110, 253, 0.15);
+}
   section, .website-project-card {
     transition: box-shadow .65s ease, border-color .65s ease, background-color .65s ease;
   }
